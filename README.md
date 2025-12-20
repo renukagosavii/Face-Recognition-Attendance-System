@@ -1,4 +1,5 @@
 Face Recognition Attendance System
+
 React frontend + Flask backend.A web-based attendance system using face recognition. Users can register their faces and mark attendance automatically.
 
 Features:-
